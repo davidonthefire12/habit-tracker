@@ -14,3 +14,7 @@
 ## Usage
 Click a cell: done → N/A → cleared. Missing days stay as history; months are never overwritten.
 Timezone: set `user_settings.tz_offset_min` (e.g. 420 for UTC+7) to control what "today" means.
+
+## Railway
+The included `Dockerfile` builds with the latest stable Rust + cargo-leptos; Railway picks it up automatically
+(do not use a plain `cargo build --release`). In the service's Variables, set `DATABASE_URL` to your Neon string.
